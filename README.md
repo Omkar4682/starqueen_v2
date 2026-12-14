@@ -68,11 +68,12 @@ The **StarQueen Cafe Management System** is a full-stack web application designe
 ### Database
 
 * MySQL
-
+* 
 ### Frontend
 
 * HTML5
 * CSS3
+* React
 * JavaScript
 
 ### Django Features Used
